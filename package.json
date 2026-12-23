@@ -1,0 +1,25 @@
+{
+  "name": "finflow-rd",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dashboard financiero personal en React + Vite + Tailwind CSS con soporte RD$/US$, filtros reactivos, gráficos SVG interactivos, metas de ahorro y exportación CSV.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "SINGLE_FILE=true vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.1.0"
+  }
+}
