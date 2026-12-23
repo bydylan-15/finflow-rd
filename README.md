@@ -2,6 +2,8 @@
 
 Aplicación web moderna de control financiero personal diseñada con enfoque en el mercado dominicano (**RD$ / US$**), creada con **React 19**, **Vite** y **Tailwind CSS**.
 
+**Demo en vivo:** [bydylan-15.github.io/finflow-rd](https://bydylan-15.github.io/finflow-rd/)
+
 ## Características principales
 
 - **Cambio instantáneo de moneda (RD$ ↔ US$):** Conversión reactiva en todos los KPIs, gráficos, metas de ahorro y exportación CSV.
