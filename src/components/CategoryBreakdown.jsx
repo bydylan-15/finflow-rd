@@ -1,5 +1,5 @@
 import { CATEGORY_MAP } from '../data/initialData';
-import { formatMoney } from '../utils/currency';
+import { formatCompact, formatMoney } from '../utils/currency';
 
 export default function CategoryBreakdown({ transactions, currency, exchangeRate }) {
   const expenses = transactions.filter((t) => t.type === 'expense');
@@ -65,10 +65,10 @@ export default function CategoryBreakdown({ transactions, currency, exchangeRate
                 );
               })}
             </svg>
-            <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-3">
+            <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-3" title={formatMoney(total, currency, exchangeRate)}>
               <span className="text-[11px] text-slate-500 dark:text-slate-400">Total</span>
               <span className="text-xs font-bold tabular-nums text-slate-900 dark:text-white">
-                {formatMoney(total, currency, exchangeRate)}
+                {formatCompact(total, currency, exchangeRate)}
               </span>
             </div>
           </div>

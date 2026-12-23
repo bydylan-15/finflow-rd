@@ -12,7 +12,7 @@ export default function CashflowChart({ history, currentIncome, currentExpense, 
   const maxVal = Math.max(10000, ...data.flatMap((d) => [d.income, d.expense])) * 1.12;
   const chartH = 190;
   const chartW = 540;
-  const padL = 54;
+  const padL = 66;
   const padR = 16;
   const padT = 16;
   const padB = 30;
